@@ -19,7 +19,7 @@ Edit the Markdown on the left. It compiles **in your browser** — the exact sam
 compiler the CLI ships — and runs live on the right. No install, no build step.
 
 ::: div .pg-picker
-:button "Store + cart" -> activeExample = "store"
+:button "Store + Cart" -> activeExample = "store"
 :button "Counter" -> activeExample = "counter"
 :button "Plain Markdown" -> activeExample = "markdown"
 :::

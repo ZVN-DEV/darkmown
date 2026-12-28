@@ -12,7 +12,6 @@ transitions: true
 <main class="wide app-blog">
 
 <header class="blog-head">
-  <span class="eyebrow">The Darkmown Blog</span>
 
 # Notes from the framework
 

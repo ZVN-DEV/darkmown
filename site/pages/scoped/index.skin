@@ -6,18 +6,18 @@ scoped
    single rule opting back out to a plain, unscoped selector. */
 
 .intro
-  margin 2rem 0 3rem
+  margin $s-6 0 $s-8
 
 .duo
-  margin 3rem 0
+  margin $s-8 0
 
 .how
-  margin 4rem 0 2rem
+  margin $s-9 0 $s-6
 
 .how ul
   color $ink-soft
 
 /* :global escape — this selector ships UNSCOPED, matching site-wide. */
 :global(.scoped-note)
-  font-size .85rem
+  font-size $t-1
   color $muted

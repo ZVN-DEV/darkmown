@@ -12,22 +12,22 @@ page
   font system-ui, -apple-system, "Segoe UI", Roboto, sans-serif
   color $pgink
   bg $pgbg
-  line-height 1.6
+  font-size $t-2
+  line-height $lh-2
 
 main
-  max-width 1100px
+  max-width calc($frame + $gutter * 2)
   margin 0 auto
-  padding 2.5rem 1.5rem 4rem
+  padding $s-8 $gutter $s-10
 
 .pg-intro h1
-  font-size 2.6rem
-  line-height 1.05
-  margin 0 0 .6rem
+  font-size $t-5
+  line-height $lh-5
+  margin 0 0 $s-2
   color $pgink
 
 .pg-intro p
   color $pgmuted
-  max-width 46rem
 
 .pg-intro a
   color $pgaccent
@@ -35,14 +35,14 @@ main
 .pg-picker
   display flex
   flex-wrap wrap
-  gap .5rem
-  margin 1.4rem 0 1rem
+  gap $s-2
+  margin $s-5 0 $s-4
 
 .pg-picker button
   font inherit
-  font-size .92rem
-  font-weight 560
-  padding .5rem 1rem
+  font-size $t-1
+  font-weight 500
+  padding $s-2 $s-4
   color $pgink
   bg $pgpanel
   border 1px solid $pgline
@@ -61,8 +61,8 @@ main
 .pg-workbench
   display grid
   grid-template-columns 1fr 1fr
-  gap 1rem
-  margin-top 1.5rem
+  gap $s-4
+  margin-top $s-5
   align-items stretch
 
 .pg-pane
@@ -71,26 +71,24 @@ main
   min-width 0
 
 .pg-label
-  font-size .78rem
+  font-size $t-1
   font-weight 600
-  letter-spacing .04em
-  text-transform uppercase
   color $pgmuted
-  margin-bottom .5rem
+  margin-bottom $s-2
 
 .pg-editor
   width 100%
-  min-height 30rem
+  min-height 480px
   flex 1
   resize vertical
-  padding 1rem 1.1rem
+  padding $s-4 $s-4
   color $pgink
   bg $pgpanel
   border 1px solid $pgline
   radius $pgradius
   font ui-monospace, "SF Mono", Menlo, Consolas, monospace
-  font-size .9rem
-  line-height 1.55
+  font-size $t-1
+  line-height $lh-1
   tab-size 2
 
 .pg-editor:focus-visible
@@ -100,22 +98,22 @@ main
 
 .pg-preview
   width 100%
-  min-height 30rem
+  min-height 480px
   flex 1
   border 1px solid $pgline
   radius $pgradius
   bg #12190f
 
 .pg-error
-  margin .75rem 0 0
-  padding .9rem 1.1rem
+  margin $s-3 0 0
+  padding $s-4 $s-4
   color #ffd9d0
   bg #2a1712
   border 1px solid #6b2c1e
   radius $pgradius
   font ui-monospace, "SF Mono", Menlo, Consolas, monospace
-  font-size .82rem
-  line-height 1.5
+  font-size $t-1
+  line-height $lh-1
   white-space pre-wrap
   word-break break-word
 
@@ -123,6 +121,6 @@ main
   .pg-workbench
     grid-template-columns 1fr
   .pg-editor
-    min-height 18rem
+    min-height 288px
   .pg-preview
-    min-height 22rem
+    min-height 352px

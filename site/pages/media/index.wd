@@ -12,9 +12,8 @@ transitions: true
 <main class="wide app-media">
 
 <header class="media-head">
-<span class="eyebrow">New in 1.0</span>
 
-# *Media*, the Markdown way
+# Media, the Markdown way
 
 Video, audio, and third-party embeds used to be the one place a Markdown page fell
 back to raw HTML — `<video>` tags, `<iframe>` soup, privacy footguns, and

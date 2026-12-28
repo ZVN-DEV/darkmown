@@ -14,11 +14,7 @@ transitions: true
 ::: section #interactions
 
 ::: ix-head
-::: eyebrow .ix-eyebrow
-Pay-for-what-you-use interactions
-:::
-
-# *Interactions*
+# Interactions
 
 ::: ix-tagline
 A range slider, drag-to-reorder, and a carousel — all declared in Markdown. The

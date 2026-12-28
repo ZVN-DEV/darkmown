@@ -3,40 +3,35 @@
    pager live here. Namespaced under .app-blog so it can't leak. */
 
 .app-blog
-  max-width 52rem
 
 .app-blog .blog-head
-  margin 2.5rem 0 2rem
+  margin $s-7 0 $s-6
 
 .app-blog .blog-head .eyebrow
   display inline-block
-  font-size .78rem
+  font-size $t-1
   font-weight 600
-  text-transform uppercase
-  letter-spacing .12em
   color var(--accent)
-  margin-bottom .6rem
+  margin-bottom $s-2
 
 .app-blog .blog-head h1
-  margin .2rem 0 .8rem
-  line-height 1.1
+  margin $s-1 0 $s-3
 
 .app-blog .blog-head p
   color var(--muted)
-  max-width 38rem
 
 /* The list of posts. */
 .app-blog .post-list
   display flex
   flex-direction column
-  gap 1.1rem
-  margin 2rem 0
+  gap $s-4
+  margin $s-6 0
 
 .app-blog .post-card
   background var(--panel)
   border 1px solid var(--line)
   radius var(--radius-lg)
-  padding 1.5rem 1.6rem
+  padding $s-5 $s-5
   transition border-color .15s ease, transform .15s ease, box-shadow .15s ease
 
 .app-blog .post-card:hover
@@ -48,8 +43,8 @@
   display flex
   align-items center
   flex-wrap wrap
-  gap .55rem
-  margin-bottom .55rem
+  gap $s-2
+  margin-bottom $s-2
 
 /* Each meta item (time / tag) renders as its own paragraph; strip the default
    block margins so they sit inline in the flex row. */
@@ -58,26 +53,24 @@
   display inline-flex
 
 .app-blog .post-meta time
-  font-size .82rem
+  font-size $t-1
   font-weight 600
   color var(--muted)
   font-variant-numeric tabular-nums
 
 .app-blog .tag
-  font-size .72rem
+  font-size $t-1
   font-weight 600
-  text-transform uppercase
-  letter-spacing .06em
   color var(--accent-deep)
   background var(--accent-soft)
   border 1px solid color-mix(in srgb, var(--accent) 30%, transparent)
-  padding .15rem .5rem
+  padding $s-1 $s-2
   radius 999px
 
 .app-blog .post-card h3
-  margin .1rem 0 .5rem
-  font-size 1.4rem
-  line-height 1.2
+  margin $s-1 0 $s-2
+  font-size $t-3
+  line-height $lh-3
 
 .app-blog .post-card h3 a
   color var(--ink)
@@ -88,11 +81,10 @@
 
 .app-blog .post-excerpt
   color var(--ink-soft)
-  margin 0 0 .8rem
-  line-height 1.55
+  margin 0 0 $s-3
 
 .app-blog .post-more a
-  font-size .88rem
+  font-size $t-1
   font-weight 600
   color var(--accent)
   text-decoration none
@@ -102,8 +94,8 @@
 
 .app-blog .empty-note
   color var(--muted)
-  font-style italic
-  padding 2rem
+  font-style normal
+  padding $s-6
   text-align center
   border 1px dashed var(--line)
   radius var(--radius)
@@ -113,9 +105,9 @@
   display flex
   align-items center
   justify-content space-between
-  gap 1rem
-  margin 2.5rem 0 3rem
-  padding-top 1.4rem
+  gap $s-4
+  margin $s-7 0 $s-8
+  padding-top $s-5
   border-top 1px solid var(--line)
 
 .app-blog .pager-side
@@ -129,7 +121,7 @@
   text-align right
 
 .app-blog .pager-now
-  font-size .85rem
+  font-size $t-1
   font-weight 600
   color var(--muted)
   white-space nowrap

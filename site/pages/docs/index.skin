@@ -2,40 +2,39 @@
    readable single-column reference. Only docs-specific layout here. */
 
 main.docs
-  max-width 760px
+  max-width calc($frame + $gutter * 2)
 
 .docs-hero
-  padding 2rem 0 1.5rem
-  margin-bottom 1rem
+  padding $s-6 0 $s-5
+  margin-bottom $s-4
   border-bottom 1px solid $line
 
 .docs-hero h1
-  margin .2rem 0 .5rem
+  margin $s-1 0 $s-2
 
 .docs-hero p
-  font-size 1.12rem
+  font-size $t-2
   color $ink-soft
-  max-width 60ch
 
 /* On-page TOC — a compact multi-column block of plain # anchors. */
 .docs-toc
   border 1px solid $line
   bg $panel
   radius $radius
-  padding 1.1rem 1.35rem
-  margin 1.25rem 0 .5rem
+  padding $s-4 $s-5
+  margin $s-4 0 $s-2
 
 .docs-toc ul
   columns 2
-  column-gap 2.5rem
-  margin .55rem 0 0
+  column-gap $s-7
+  margin $s-2 0 0
   padding 0
   list-style none
 
 .docs-toc li
-  margin .18rem 0
+  margin $s-1 0
   break-inside avoid
-  font-size .95rem
+  font-size $t-1
 
 .docs-toc a
   font-weight 500
@@ -46,13 +45,13 @@ main.docs
 
 /* Section headings get a quiet rule above them so the long page scans. */
 main.docs h2
-  margin-top 3rem
-  padding-top 1.4rem
+  margin-top $s-8
+  padding-top $s-5
   border-top 1px solid $line
-  font-size 1.55rem
+  font-size $t-3
 
 main.docs h3
-  margin-top 2rem
+  margin-top $s-6
   color $accent-deep
 
 main.docs p, main.docs li
@@ -63,24 +62,24 @@ main.docs strong
 
 main.docs a
   color $accent
-  font-weight 550
+  font-weight 500
 
 /* Tight, legible lists for the rule-heavy reference sections. */
 main.docs ul
-  padding-left 1.2rem
+  padding-left $s-4
 
 main.docs li
-  margin .35rem 0
+  margin $s-1 0
 
 main.docs li code
-  white-space nowrap
+  overflow-wrap anywhere
 
 .feature-card
   border 1px solid $line
   bg $panel
-  padding 1.1rem 1.25rem
+  padding $s-4 $s-4
   radius $radius
-  margin 1rem 0
+  margin $s-4 0
 
 .feature-card strong
   color $warm

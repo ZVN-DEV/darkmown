@@ -85,7 +85,7 @@ This demo points `from=` at a static file (which ignores the header), so it stay
 :form into profile
 :input name placeholder="Your name" required
 :input quest placeholder="Your quest"
-:submit "Save profile"
+:submit "Save Profile"
 :endform
 
 :if profile
@@ -100,7 +100,7 @@ Darkmown does not own your backend: point a form at any endpoint. With JS, the s
 
 :form action="/api/echo/" into reply
 :input message placeholder="Say something to the server"
-:submit "Send to server"
+:submit "Send to Server"
 :endform
 
 :if reply
@@ -125,9 +125,9 @@ In `darkmown dev` and `darkmown serve` the echo endpoint runs locally; on darkmo
 
 The cart holds { items.length } item(s) worth ${ total }.
 
-:button "Add sticker" -> items += {"id": "sticker", "name": "Sticker"}
-:button "Add poster" -> items += {"id": "poster", "name": "Poster"}
-:button "Empty cart" -> items = []
+:button "Add Sticker" -> items += {"id": "sticker", "name": "Sticker"}
+:button "Add Poster" -> items += {"id": "poster", "name": "Poster"}
+:button "Empty Cart" -> items = []
 :::
 
 `:computed total = items.length * 4` derives state from state, so the price updates with every cart change, persistence included.
@@ -169,7 +169,7 @@ Scroll me into view and I will load.
 - Routine
 - Urgent
 :textarea message placeholder="How can we help?"
-:submit "Send inquiry"
+:submit "Send Inquiry"
 :endform
 
 :if inquiry

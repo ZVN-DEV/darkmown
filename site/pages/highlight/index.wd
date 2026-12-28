@@ -16,11 +16,7 @@ transitions: true
 :theme
 
 ::: hl-head
-::: eyebrow .hl-eyebrow
-Build-time syntax highlighting
-:::
-
-# *Highlighted code*
+# Highlighted Code
 
 ::: hl-tagline
 Fenced code blocks highlight at **build time** — HTML and CSS only, no client

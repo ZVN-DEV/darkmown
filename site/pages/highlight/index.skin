@@ -1,40 +1,35 @@
 main.app-highlight
-  max-width 1000px
+  max-width calc($frame + $gutter * 2)
   margin 0 auto
-  padding 2.5rem 1.5rem
+  padding $s-7 $gutter
 
 .hl-eyebrow
-  text-transform uppercase
-  letter-spacing .08em
-  font-size .8rem
+  font-size $t-1
   opacity .7
 
 .hl-tagline
-  font-size 1.05rem
+  font-size $t-2
   opacity .85
-  margin-top .5rem
-  max-width 60ch
+  margin-top $s-2
 
 /* Theme toggle — reuse the ledger's pill-button switch so flipping the theme
    recolors every highlighted block at once. */
 .app-highlight .theme-switch
   display inline-flex
   align-items center
-  gap .4rem
-  font-size .75rem
+  gap $s-2
+  font-size $t-1
   font-weight 600
-  letter-spacing .04em
-  text-transform uppercase
   color $muted
-  margin 1.5rem 0 .5rem
+  margin $s-5 0 $s-2
 
 .app-highlight .theme-switch button[data-wd-action]
   border 1px solid $line
   bg $panel
   color $ink-soft
-  font-size .8rem
+  font-size $t-1
   font-weight 600
-  padding .4rem .8rem
+  padding $s-2 $s-3
   radius 999px
   cursor pointer
   transition color .14s ease, border-color .14s ease, background .14s ease
@@ -44,31 +39,29 @@ main.app-highlight
   border-color $accent
 
 .hl-grid
-  margin 1rem 0 1.5rem
+  margin $s-4 0 $s-5
 
 .hl-panel
-  padding 1.4rem 1.5rem
+  padding $s-5 $s-5
 
 .hl-panel h3
   margin-top 0
-  margin-bottom .6rem
-  font-size 1rem
+  margin-bottom $s-2
+  font-size $t-1
   color $muted
-  text-transform uppercase
-  letter-spacing .04em
 
 .hl-panel pre
   margin 0
 
 .hl-note
-  margin-top 1.5rem
-  padding 1rem 1.25rem
+  margin-top $s-5
+  padding $s-4 $s-4
   border 1px solid $line
   border-left 3px solid $accent
   bg $panel
   radius $radius-sm
   color $ink-soft
-  font-size .95rem
+  font-size $t-1
 
 .hl-degrade
   border-left-color $muted

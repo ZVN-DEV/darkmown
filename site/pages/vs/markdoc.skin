@@ -5,19 +5,19 @@
 .versus
   display grid
   grid-template-columns 1fr 1fr
-  gap 1.25rem
+  gap $s-4
   align-items start
-  margin 2.75rem 0 2.5rem
+  margin $s-7 0 $s-7
 
 .vs-card
   border 1px solid $line
   radius $radius
   bg $panel
-  padding 1.35rem
+  padding $s-5
   display flex
   flex-direction column
   min-width 0
-  box-shadow 0 1px 2px rgba(28,24,20,.04)
+  box-shadow none
 
 .vs-card.vs-dark
   background linear-gradient(180deg, $accent-soft, $panel)
@@ -25,29 +25,29 @@
 
 /* First line of each card is the filename, authored as inline code. */
 .vs-card > p:first-child
-  margin 0 0 .85rem
-  font-size .82rem
+  margin 0 0 $s-3
+  font-size $t-1
   color $muted
 
 .vs-card > p:first-child code
-  font-size .82rem
+  font-size $t-1
   color $ink
 
 .vs-card pre
-  margin .25rem 0 .75rem
-  padding-right 1rem
-  font-size .78rem
-  line-height 1.55
+  margin $s-1 0 $s-3
+  padding-right $s-4
+  font-size $t-1
+  line-height $lh-1
   overflow-x auto
 
 .vs-card p
-  font-size .92rem
+  font-size $t-1
 
 .vs-card > p:last-child
   margin auto 0 0
-  padding-top .5rem
+  padding-top $s-2
 
 @media (max-width: 720px)
   .versus
     grid-template-columns 1fr
-    gap 1rem
+    gap $s-4

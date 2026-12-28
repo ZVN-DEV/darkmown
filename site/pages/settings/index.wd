@@ -10,7 +10,6 @@ description: Outside a :form, the three field directives bind straight to a decl
 <main>
 
 <section class="intro">
-  <span class="eyebrow">Darkmown 2.7</span>
 
 # Bound controls
 
@@ -75,7 +74,7 @@ Image previews are off, so the list loads text only.
 
 Settings as one line each: **{ density }**, **{ theme_pick }**, previews { previews }.
 
-:button "Reset to defaults" -> density reset; theme_pick reset; previews reset
+:button "Reset to Defaults" -> density reset; theme_pick reset; previews reset
 
 </section>
 
@@ -88,7 +87,7 @@ Settings as one line each: **{ density }**, **{ theme_pick }**, previews { previ
 - A bound `:checkbox` carries a **boolean**, so it takes exactly one `- Label` line, the label to show beside it. The multi-value checkbox group is the in-form behavior and is unchanged.
 - Inside a `:form` nothing changed at all, even if a `:state` of the same name happens to exist elsewhere on the page.
 
-<a class="btn primary" href="/docs/#bound-controls-outside-a-form">Read the docs on bound controls</a>
+<a class="btn primary" href="/docs/#bound-controls-outside-a-form">Read the Docs on Bound Controls</a>
 
 </section>
 

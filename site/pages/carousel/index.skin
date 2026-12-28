@@ -2,39 +2,36 @@
    row the colocated index.js slides with a transform. Reuses base tokens. ──── */
 
 .app-swiper
-  max-width 56rem
   margin 0 auto
-  padding 2.5rem 1.25rem 4rem
+  padding $s-7 $s-4 $s-9
 
 .app-swiper .swiper-head
-  margin-bottom 1.75rem
+  margin-bottom $s-5
 
 .app-swiper .swiper-eyebrow
-  font-size .72rem
+  font-size $t-1
   font-weight 700
-  letter-spacing .14em
-  text-transform uppercase
   color $accent
 
 .app-swiper h1
-  margin .4rem 0 0
-  font-size 2.4rem
+  margin $s-2 0 0
+  font-size $t-5
+  line-height $lh-5
   letter-spacing -.02em
   color $ink
 
 .app-swiper .swiper-tagline
-  margin .7rem 0 0
-  max-width 42rem
+  margin $s-3 0 0
   color $ink-soft
-  font-size 1rem
-  line-height 1.6
+  font-size $t-1
+  line-height $lh-1
 
 .app-swiper .swiper-head code, .app-swiper .swiper-tagline code, .app-swiper .swiper-readout code
   bg $code-bg
   color $code-ink
-  padding .06rem .32rem
-  radius 6px
-  font-size .85em
+  padding $s-1 $s-1
+  radius 8px
+  font-size $t-1
 
 /* Stage */
 .app-swiper .swiper-stage
@@ -43,7 +40,7 @@
 .app-swiper .swiper-viewport
   overflow hidden
   border 1px solid $line-soft
-  radius 18px
+  radius 16px
   background $sunk
   cursor grab
   touch-action pan-y
@@ -82,18 +79,18 @@
   bottom 0
   display flex
   flex-direction column
-  gap .15rem
-  padding 1.5rem 1.25rem 1rem
+  gap $s-1
+  padding $s-5 $s-4 $s-4
   color #fff
   background linear-gradient(to top, rgba(10,8,6,.72), rgba(10,8,6,0))
 
 .app-swiper .swipe-slide figcaption strong
   color #fff
-  font-size 1.15rem
+  font-size $t-2
   letter-spacing -.01em
 
 .app-swiper .swipe-slide figcaption span
-  font-size .82rem
+  font-size $t-1
   opacity .85
   font-variant-numeric tabular-nums
 
@@ -102,21 +99,21 @@
   display flex
   align-items center
   justify-content center
-  gap 1rem
-  margin 1.1rem 0 .25rem
+  gap $s-4
+  margin $s-4 0 $s-1
 
 .app-swiper .swiper-arrow
   flex 0 0 auto
-  width 2.6rem
-  height 2.6rem
+  width 40px
+  height 40px
   display inline-flex
   align-items center
   justify-content center
   border 1px solid $line
   background $panel
   color $ink-soft
-  font-size 1.4rem
-  line-height 1
+  font-size $t-3
+  line-height $lh-3
   radius 999px
   cursor pointer
   transition color .14s ease, border-color .14s ease, transform .14s ease
@@ -133,18 +130,18 @@
 .app-swiper .swiper-dots
   display inline-flex
   align-items center
-  gap .4rem
+  gap $s-2
 
 .app-swiper .dot button[data-wd-action]
-  width 1.6rem
-  height 1.6rem
+  width 24px
+  height 24px
   display inline-flex
   align-items center
   justify-content center
   border 0
   background transparent
   /* collapse the visible digit — it stays the button's accessible name */
-  font-size 0
+  font-size $t-1
   border-radius 999px
   cursor pointer
   position relative
@@ -152,8 +149,8 @@
 .app-swiper .dot button[data-wd-action]::after
   content ""
   position absolute
-  width .5rem
-  height .5rem
+  width 8px
+  height 8px
   border-radius 999px
   background $line
   transition background .18s ease, transform .18s ease
@@ -166,19 +163,19 @@
   background $accent-deep
 
 .app-swiper .swiper-readout
-  margin 1rem 0 0
+  margin $s-4 0 0
   text-align center
-  font-size .9rem
+  font-size $t-1
   color $muted
 
 .app-swiper .swiper-readout strong
   color $ink
 
 .app-swiper .swiper-readout kbd
-  font-size .8em
+  font-size $t-1
 
 .app-swiper .source-reveal
-  margin-top 2rem
+  margin-top $s-6
 
 @media (prefers-reduced-motion: reduce)
   .app-swiper .swiper-track

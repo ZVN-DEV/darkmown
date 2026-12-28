@@ -12,22 +12,20 @@ transitions: true
 <main class="wide showcase">
 
 <header class="sc-hero">
-<span class="eyebrow">Built with Darkmown</span>
 
 # Real apps. Written in Markdown.
 
 Each of these is a complete, working app — a storefront with a cart, a live status dashboard, an interactive pricing builder, a guided quiz. Open one, use it, then **view its source**. It's a Markdown file you can read top to bottom.
 
 <div class="sc-cta">
-<a class="btn primary" href="/folio/">Open the storefront</a>
-<a class="btn" href="/docs/">Read the docs</a>
+<a class="btn primary" href="/folio/">Open the Storefront</a>
+<a class="btn" href="/docs/">Read the Docs</a>
 </div>
 </header>
 
 <section class="sc-apps">
 
 ::: card .sc-app .sc-folio
-<span class="sc-emoji">🛍️</span>
 
 ### Folio — boutique storefront
 
@@ -39,7 +37,6 @@ A multi-page shop where the cart **persists across pages, reloads, and browser t
 :::
 
 ::: card .sc-app .sc-pulse
-<span class="sc-emoji">📈</span>
 
 ### Pulse — status dashboard
 
@@ -51,7 +48,6 @@ A service dashboard driven by `:fetch` — loading, error, and empty states, liv
 :::
 
 ::: card .sc-app .sc-forge
-<span class="sc-emoji">🧩</span>
 
 ### Forge — plan configurator
 
@@ -63,7 +59,6 @@ Build your plan: toggle features, adjust seats, watch the price recompute instan
 :::
 
 ::: card .sc-app .sc-compass
-<span class="sc-emoji">🧭</span>
 
 ### Compass — product finder
 
@@ -75,7 +70,6 @@ A guided quiz that asks a few questions, scores your answers, and recommends a m
 :::
 
 ::: card .sc-app .sc-ledger
-<span class="sc-emoji">📒</span>
 
 ### Ledger — sortable expense table
 

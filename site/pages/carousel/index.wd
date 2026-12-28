@@ -17,11 +17,7 @@ transitions: true
 :computed human = slide + 1
 
 ::: swiper-head
-::: eyebrow .swiper-eyebrow
-The escape hatch
-:::
-
-# A *swiper*, wired to `wd.subscribe`
+# A swiper, wired to `wd.subscribe`
 
 ::: swiper-tagline
 Darkmown owns the reactive `slide` state, the indicator dots, and the live readout —

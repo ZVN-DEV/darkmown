@@ -2,50 +2,48 @@
    no framework JS, so nothing here is reactive. Reuses base tokens. ───────── */
 
 .app-media
-  max-width 52rem
   margin 0 auto
-  padding 2.5rem 1.25rem 4rem
+  padding $s-7 $s-4 $s-9
 
 .app-media .media-head
-  margin-bottom 2rem
+  margin-bottom $s-6
 
 .app-media .media-head .eyebrow
   color $accent
 
 .app-media h1
-  margin .5rem 0 0
-  font-size 2.5rem
+  margin $s-2 0 0
+  font-size $t-5
+  line-height $lh-5
   letter-spacing -.02em
   color $ink
 
 .app-media .media-head p
-  margin 1rem 0 0
-  max-width 42rem
+  margin $s-4 0 0
   color $ink-soft
-  font-size 1.02rem
-  line-height 1.6
+  font-size $t-2
+  line-height $lh-2
 
 .app-media .media-head code, .app-media .media-label code, .app-media .media-note code
   bg $code-bg
   color $code-ink
-  padding .08rem .35rem
-  radius 6px
-  font-size .85em
+  padding $s-1 $s-1
+  radius 8px
+  font-size $t-1
 
 /* Each player sits in its own labelled card */
 .app-media .media-panel
-  padding 1.25rem 1.25rem 1.1rem
-  margin 1.25rem 0
+  padding $s-4 $s-4 $s-4
+  margin $s-4 0
   border 1px solid $line-soft
   radius 16px
   bg $panel
 
 .app-media .media-label
-  font-size .8rem
+  font-size $t-1
   font-weight 600
-  letter-spacing .02em
   color $muted
-  margin-bottom .85rem
+  margin-bottom $s-3
 
 .app-media .media-label p
   margin 0
@@ -70,13 +68,13 @@
   background $sunk
 
 .app-media .media-note
-  margin .9rem 0 0
-  font-size .88rem
-  line-height 1.55
+  margin $s-4 0 0
+  font-size $t-1
+  line-height $lh-1
   color $muted
 
 .app-media .media-note p
   margin 0
 
 .app-media .source-reveal
-  margin-top 2rem
+  margin-top $s-6

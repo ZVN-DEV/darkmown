@@ -5,6 +5,7 @@ description: One .wd file: static prose, fetched data, looped results with neste
 ---
 
 @include /nav.wd
+@include /base.wd
 
 <main>
 
@@ -33,12 +34,12 @@ This whole section is plain Markdown. The list below is unrolled **at build time
 ::: card .roadmap-row
 **{ item.title }**
 :if item.blocked
-<span class="badge blocked">blocked</span>
+<span class="badge blocked">Blocked</span>
 :else
 :if item.shipped
-<span class="badge shipped">shipped ✓</span>
+<span class="badge shipped">Shipped ✓</span>
 :else
-<span class="badge wip">in progress</span>
+<span class="badge wip">In Progress</span>
 :endif
 :endif
 :::
@@ -59,7 +60,7 @@ No ternaries, no `.map()`, no framework. The outer `:if` checks `blocked`, the i
 
 You are watching { stars } item(s).
 
-:button "★ Watch one" -> stars++
+:button "★ Watch One" -> stars++
 :button "Reset" -> stars = 0
 
 :if milestone
@@ -73,7 +74,7 @@ This form posts to the demo echo endpoint and shows the reply. With JavaScript i
 
 :form action="/api/echo/" into reply
 :input note placeholder="Tell us what you'd build with this"
-:submit "Send to the server"
+:submit "Send to the Server"
 :endform
 
 :if reply

@@ -1,116 +1,156 @@
-/* Colocated post styling — a .skin next to a .md attaches automatically, so
+/* Colocated post styling: a .skin next to a .md attaches automatically, so
    these prose pages stay static (zero JS) yet still read on-brand. A .md can't
    @include /base.wd, so this reading skin carries the site's tokens itself.
    Kept in sync with site/_/base.skin; copy it beside each new post. */
 
 tokens
   ink #1c1814
-  ink-soft #4b4239
-  muted #756a5d
-  paper #faf8f3
+  ink-soft #454545
+  muted #6b6b6b
+  paper #ffffff
   panel #ffffff
-  sunk #efe9dc
-  line #e7e1d4
+  sunk #f0f0ef
+  line #e4e4e2
   accent #0f6b5e
   accent-deep #0a4f45
-  accent-soft #e3f0ec
-  code-bg #1b2420
-  code-ink #e9efe7
-  code-line #2c3b34
+  accent-soft #e6f0ee
+  code-bg #1d201f
+  code-ink #e9ece9
+  code-line #2e3331
   radius 12px
+  s-1 4px
+  s-2 8px
+  s-3 12px
+  s-4 16px
+  s-5 24px
+  s-6 32px
+  s-7 40px
+  s-8 48px
+  s-9 64px
+  s-11 96px
+  t-1 14px
+  lh-1 20px
+  t-2 18px
+  lh-2 28px
+  t-3 24px
+  lh-3 32px
+  t-4 36px
+  lh-4 40px
+  t-5 56px
+  lh-5 60px
+  frame 1320px
+  gutter 24px
 
 tokens dark
-  ink #ece6db
-  ink-soft #c3bbab
-  muted #9a9081
-  paper #14110d
-  panel #1e1913
-  sunk #221d17
-  line #2f281f
+  ink #ececea
+  ink-soft #c4c4c2
+  muted #9a9a98
+  paper #121212
+  panel #1b1b1b
+  sunk #212121
+  line #2e2e2e
   accent #5ccab4
   accent-deep #8fe0cf
   accent-soft #16302a
-  code-bg #100d0a
-  code-ink #e4ebe2
-  code-line #2a231b
+  code-bg #0e0e0e
+  code-ink #e4e7e4
+  code-line #2a2a2a
+
+@media (max-width: 760px)
+  :root
+    --gutter 16px
+    --t-4 28px
+    --lh-4 32px
+    --t-5 36px
+    --lh-5 40px
 
 html
   bg $paper
 
 page
-  max-width 720px
+  max-width calc($frame + $gutter * 2)
   margin 0 auto
-  padding 3rem 1.5rem 5rem
+  padding $s-8 $gutter $s-11
   font-family ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, Cambria, serif
-  font-size 18px
-  line-height 1.7
+  font-size $t-2
+  line-height $lh-2
   color $ink
   bg $paper
   -webkit-font-smoothing antialiased
   text-rendering optimizeLegibility
 
-h1
-  font-size clamp(2rem, 5vw, 2.8rem)
-  line-height 1.12
-  letter-spacing -.022em
-  margin 1rem 0 1.25rem
+h1, h2, h3
+  font-weight 600
   color $ink
+  text-wrap balance
+
+h1
+  font-size $t-5
+  line-height $lh-5
+  letter-spacing -.025em
+  margin $s-4 0 $s-5
 
 h2
-  font-size 1.5rem
-  line-height 1.2
-  letter-spacing -.012em
-  margin 2.4rem 0 .6rem
-  color $ink
+  font-size $t-4
+  line-height $lh-4
+  letter-spacing -.02em
+  margin $s-8 0 $s-4
 
 h3
-  font-size 1.2rem
-  margin 1.8rem 0 .4rem
-  color $ink
+  font-size $t-3
+  line-height $lh-3
+  margin $s-7 0 $s-2
 
 p
-  margin 1.1rem 0
+  margin $s-4 0
+
+p, li, blockquote
+  text-wrap pretty
 
 a
   color $accent
   text-underline-offset 2px
+  transition color .16s ease
 
 a:hover
   color $accent-deep
 
 strong
-  font-weight 650
+  font-weight 600
   color $ink
 
 hr
   border 0
   border-top 1px solid $line
-  margin 2.5rem 0
+  margin $s-7 0
 
 ul, ol
-  margin 1.1rem 0
-  padding-left 1.4rem
+  margin $s-4 0
+  padding-left $s-5
 
 li
-  margin .35rem 0
+  margin $s-1 0
 
 code
   font-family ui-monospace, "SF Mono", Menlo, Consolas, monospace
-  font-size .88em
+  font-size $t-1
   bg $sunk
   color $accent-deep
-  padding .12rem .36rem
-  radius 6px
+  padding 0 $s-1
+  radius 4px
+
+h1 code, h2 code, h3 code
+  font-size 1em
 
 pre
   bg $code-bg
   color $code-ink
-  padding 1.2rem 1.35rem
-  margin 1.5rem 0
+  padding $s-4 $s-5
+  margin $s-5 0
   radius $radius
   overflow-x auto
-  line-height 1.62
-  font-size .87rem
+  font-size $t-1
+  line-height $lh-1
   box-shadow inset 0 0 0 1px $code-line
 
 pre code
@@ -120,8 +160,7 @@ pre code
   font-size 1em
 
 blockquote
-  margin 1.6rem 0
-  padding .6rem 1.3rem
-  border-left 3px solid $accent
+  margin $s-5 0
+  padding $s-2 $s-5
+  border-left 4px solid $accent
   color $ink-soft
-  font-style italic

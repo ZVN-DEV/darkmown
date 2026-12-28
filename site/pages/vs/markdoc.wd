@@ -89,8 +89,8 @@ Markdoc.renderers.react(content, React, {
 - **Markdoc is renderer-agnostic** (React, HTML, or your own). Darkmown compiles to static HTML plus its own small runtime, and is not a library you embed in another framework's render tree.
 - **Neither ships a component model.** Markdoc composes with `{% partial %}`, Darkmown with `@include`.
 
-[Read the docs](/docs/){.btn .primary}
-[Try Darkmown in your browser](/playground/){.btn}
+[Read the Docs](/docs/){.btn .primary}
+[Try Darkmown in Your Browser](/playground/){.btn}
 
 :::
 
