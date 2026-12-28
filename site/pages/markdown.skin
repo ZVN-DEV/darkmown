@@ -1,45 +1,87 @@
 tokens
-  ink #171717
-  paper #fbfaf7
+  ink #1c1814
+  paper #ffffff
   panel #ffffff
-  line #dedbd3
-  accent #16645a
+  line #e4e4e2
+  accent #0f6b5e
   radius 8px
+  s-1 4px
+  s-2 8px
+  s-3 12px
+  s-4 16px
+  s-5 24px
+  s-6 32px
+  s-7 40px
+  s-8 48px
+  s-9 64px
+  s-10 80px
+  s-11 96px
+  t-1 14px
+  lh-1 20px
+  t-2 18px
+  lh-2 28px
+  t-3 24px
+  lh-3 32px
+  t-4 36px
+  lh-4 40px
+  t-5 56px
+  lh-5 60px
+  frame 1320px
+  gutter 24px
+
+@media (max-width: 760px)
+  :root
+    --gutter 16px
+    --t-4 28px
+    --lh-4 32px
+    --t-5 36px
+    --lh-5 40px
 
 html
   bg $paper
 
 page
-  max-width 760px
+  max-width calc($frame + $gutter * 2)
   margin 0 auto
-  padding 3rem 2rem 5rem
+  padding $s-8 $gutter $s-10
   font ui-serif, Georgia, Cambria, serif
   color $ink
   bg $paper
-  line-height 1.7
+  font-size $t-2
+  line-height $lh-2
 
 h1
-  font-size 3rem
-  line-height 1
-  margin 2rem 0 1rem
+  font-size $t-5
+  line-height $lh-5
+  margin $s-6 0 $s-4
 
 h2
-  margin-top 2.4rem
-  padding-top 1.2rem
+  font-size $t-4
+  line-height $lh-4
+  margin $s-7 0 $s-4
+  padding-top $s-4
   border-top 1px solid $line
+
+p
+  margin $s-4 0
+
+ul, ol
+  margin $s-4 0
+  padding-left $s-5
 
 a
   color $accent
 
 code
+  font-size $t-1
   bg $panel
   border 1px solid $line
-  padding .08rem .28rem
-  radius 5px
+  padding 0 $s-1
+  radius 4px
 
 blockquote
-  margin 1rem 0
-  padding .5rem 1.2rem
+  margin $s-4 0
+  padding $s-2 $s-4
   border-left 3px solid $accent
   bg $panel
   radius $radius
@@ -51,12 +93,12 @@ table
 th
   text-align left
   border 1px solid $line
-  padding .5rem .9rem
-  bg #f1ede4
+  padding $s-2 $s-4
+  bg #f0f0ef
 
 td
   border 1px solid $line
-  padding .5rem .9rem
+  padding $s-2 $s-4
 
 img
   width 64px

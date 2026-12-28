@@ -1,46 +1,51 @@
 tokens
-  ink #171717
-  paper #fbfaf7
+  ink #1c1814
+  paper #ffffff
   panel #ffffff
-  line #e4e1d8
-  accent #16645a
-  warm #a83f2a
-  radius 10px
+  line #e4e4e2
+  accent #0f6b5e
+  warm #b8462e
+  radius 8px
 
 main
-  max-width 760px
+  max-width calc($frame + $gutter * 2)
   margin 0 auto
-  padding 2.5rem 1.5rem 4rem
-  font ui-sans-serif, system-ui, sans-serif
+  padding $s-8 $gutter $s-10
+  font-family system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif
   color $ink
 
 h1
-  font-size 2.1rem
+  font-size $t-5
+  line-height $lh-5
   letter-spacing -0.02em
 
 .boundary
-  margin 1.5rem 0
-  padding 1rem 1.2rem
+  margin $s-5 0
+  padding $s-4 $s-4
   border-left 3px solid $warm
-  background #fcf4ef
+  background color-mix(in srgb, $warm 8%, $panel)
   border-radius $radius
-  font-size .95rem
+  font-size $t-1
 
 .roadmap-row
   display flex
   align-items center
   justify-content space-between
-  gap 1rem
-  padding .75rem 1rem
-  margin .5rem 0
+  gap $s-4
+  padding $s-3 $s-4
+  margin $s-2 0
   background $panel
   border 1px solid $line
   border-radius $radius
+  flex-wrap wrap
+
+.roadmap-row > *
+  min-width 0
 
 .badge
-  font-size .8rem
+  font-size $t-1
   font-weight 600
-  padding .2rem .6rem
+  padding $s-1 $s-2
   border-radius 999px
   white-space nowrap
 
@@ -60,15 +65,15 @@ button
   display inline-flex
   align-items center
   justify-content center
-  gap .4rem
+  gap $s-2
   background $accent
   color white
   border 1px solid $accent
-  padding .55rem 1rem
-  margin .25rem .4rem .25rem 0
+  padding $s-2 $s-4
+  margin $s-1 $s-2 $s-1 0
   border-radius 999px
-  font-size .92rem
-  font-weight 560
+  font-size $t-1
+  font-weight 500
   cursor pointer
   appearance none
   transition transform .14s cubic-bezier(.2,.7,.3,1), box-shadow .14s ease
@@ -82,13 +87,13 @@ button:focus-visible
   outline-offset 2px
 
 input
-  font-size 1rem
-  padding .55rem .75rem
+  font-size $t-1
+  padding $s-2 $s-3
   border 1px solid $line
   border-radius 8px
   width 100%
-  max-width 22rem
-  margin .3rem 0
+  max-width 352px
+  margin $s-1 0
   appearance none
   transition border-color .14s ease, box-shadow .14s ease
 

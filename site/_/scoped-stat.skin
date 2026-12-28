@@ -6,18 +6,18 @@ scoped
 
 .card
   display grid
-  gap .35rem
+  gap $s-1
   justify-items center
   text-align center
-  padding 2rem 1.5rem
+  padding $s-6 $s-5
   bg $accent-deep
   border 1px solid $accent-deep
   radius $radius-lg
 
 .title
-  font-size 3rem
+  font-size $t-5
   font-weight 700
-  line-height 1
+  line-height $lh-5
   color #fff
 
 .body
@@ -26,7 +26,5 @@ scoped
   color $accent-soft
 
 .badge
-  font-size .68rem
-  text-transform uppercase
-  letter-spacing .1em
+  font-size $t-1
   color $accent

@@ -15,7 +15,7 @@ schema: WebSite
 
 ::: hero
 
-# Markdown that *runs.*
+# Markdown that runs.
 
 A `.md` file is already a page. Rename it to `.wd` and that same file gets loops, state, fetched data, and forms. No components, no JSX, no config. Pages with no state ship **zero** framework JavaScript.
 
@@ -24,8 +24,8 @@ npx @zvndev/darkmown init my-site
 ```
 
 ::: hero-cta
-[Read the docs](/docs/){.btn .primary}
-[Try it in your browser](/playground/){.btn}
+[Read the Docs](/docs/){.btn .primary}
+[Try It in Your Browser](/playground/){.btn}
 [Star on GitHub](https://github.com/ZVN-DEV/darkmown){.btn}
 :::
 
@@ -65,7 +65,7 @@ Cart: { count } item(s)
 ```
 
 ::: pairlabel
-that same file, running (type in the box)
+That same file, running. Type in the box.
 :::
 
 ::: demo
@@ -151,7 +151,7 @@ Say hello and the form round-trips to a real serverless function, then renders t
 
 :form action="/api/echo/" into reply
 :input note placeholder="What would you build with this?"
-:submit "Send it"
+:submit "Send It"
 :endform
 
 :if reply
@@ -187,9 +187,9 @@ The echo endpoint is only live on the deployed site: { reply_error }
 
 ::: hero-cta
 [Deploy to Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FZVN-DEV%2Fdarkmown){.btn .primary}
-[Read the docs](/docs/){.btn}
-[How it compares to Markdoc](/vs/markdoc/){.btn}
-[Benchmarks vs. a real Next.js site](/benchmarks/){.btn}
+[Read the Docs](/docs/){.btn}
+[How It Compares to Markdoc](/vs/markdoc/){.btn}
+[Benchmarks vs. a Real Next.js Site](/benchmarks/){.btn}
 :::
 
 :::

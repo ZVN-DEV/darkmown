@@ -6,8 +6,8 @@ scoped
 
 .card
   display grid
-  gap .6rem
-  padding 1.5rem
+  gap $s-2
+  padding $s-5
   bg $warm-soft
   border 1px solid $warm
   border-left 4px solid $warm
@@ -15,18 +15,16 @@ scoped
 
 .badge
   justify-self start
-  font-size .7rem
+  font-size $t-1
   font-weight 700
-  text-transform uppercase
-  letter-spacing .08em
   color #fff
   bg $warm
-  padding .2rem .55rem
+  padding $s-1 $s-2
   radius 999px
 
 .title
   margin 0
-  font-size 1.25rem
+  font-size $t-2
   color $ink
 
 .body

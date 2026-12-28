@@ -5,19 +5,19 @@ description: That route does not exist. Head back to the Darkmown homepage.
 ---
 
 @include /nav.wd
+@include /base.wd
 
 <main>
 
 <section class="hero">
-  <p class="eyebrow">404</p>
 
 # This page ran off the page.
 
 The route you asked for is hidden, was never created, or has moved. Nothing was lost — Markdown that runs is still one click away.
 
 <div class="actions">
-<a class="btn primary" href="/">Back to home</a>
-<a class="btn" href="/docs/">Read the docs</a>
+<a class="btn primary" href="/">Back to Home</a>
+<a class="btn" href="/docs/">Read the Docs</a>
 </div>
 </section>
 

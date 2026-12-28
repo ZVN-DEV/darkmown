@@ -11,7 +11,6 @@ transitions: true
 <main>
 
 <section class="intro">
-  <span class="eyebrow">Darkmown 1.4</span>
 
 # Scoped styles
 
@@ -39,7 +38,7 @@ Two components on this page both call their root element `.card`. In plain CSS t
 - Design **tokens stay global**: every scoped skin still reads `$accent`, `$warm`, `$radius` from `:root`, so dark mode keeps working for free.
 - A `:global(.x)` selector inside a scoped skin opts a single rule back out.
 
-<a class="btn primary" href="/docs/">Read the docs</a>
+<a class="btn primary" href="/docs/">Read the Docs</a>
 
 </section>
 

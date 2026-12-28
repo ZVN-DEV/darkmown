@@ -8,55 +8,49 @@
 /* ── Hero ───────────────────────────────────────────────────────── */
 
 .hero
-  padding 3.5rem 0 2.75rem
+  padding $s-8 0 $s-7
   border-bottom 1px solid $line
-  margin-bottom 2.5rem
+  margin-bottom $s-7
 
 .hero h1
-  max-width 15ch
-  font-size clamp(2.4rem, 6vw, 3.6rem)
-
-.hero h1 em
-  font-style italic
-  color $accent
+  margin-top 0
 
 .hero > p
-  max-width 60ch
-  font-size 1.18rem
+  font-size $t-2
   color $ink-soft
-  margin 1rem 0 1.75rem
+  margin $s-4 0 $s-5
 
 /* The install command is a plain ```sh fence; index.js appends the copy
    button, so the markup stays directive-only and works with JS off. */
 .hero pre
   position relative
-  max-width 34rem
-  margin 0 0 1.75rem
-  padding .85rem 1rem
+  max-width 544px
+  margin 0 0 $s-5
+  padding $s-3 $s-4
   border 1px solid $line
-  radius 10px
+  radius 8px
   bg $sunk
 
 .hero pre code
-  font-size .95rem
+  font-size $t-1
   color $ink
   white-space nowrap
 
 .hero pre.has-copy
-  padding-right 5.5rem
+  padding-right $s-10
 
 .hero pre .copy-cmd
   position absolute
   top 50%
-  right .6rem
+  right $s-2
   transform translateY(-50%)
-  padding .3rem .7rem
+  padding $s-1 $s-3
   border 1px solid $line
-  radius 7px
+  radius 8px
   bg $panel
   color $ink-soft
   font-family inherit
-  font-size .8rem
+  font-size $t-1
   cursor pointer
 
 .hero pre .copy-cmd:hover
@@ -70,7 +64,7 @@
 .hero-cta
   display flex
   flex-wrap wrap
-  gap .6rem
+  gap $s-2
   margin 0
 
 /* ── Source + the same file running, as one paired module ───────── */
@@ -79,28 +73,39 @@
    inside one bordered card, so the "this text produced that UI" claim reads as
    a single before/after unit rather than two unrelated page chunks. */
 .pair
-  max-width 46rem
-  margin 1.25rem 0 2.5rem
-  padding 1.25rem
+  display grid
+  grid-template-columns repeat(2, minmax(0, 1fr))
+  grid-template-rows auto 1fr
+  grid-auto-flow column
+  column-gap $s-5
+  margin $s-5 0 $s-7
+  padding $s-4
   border 1px solid $line
   radius $radius
   bg $panel
 
 .pairlabel
-  margin 0 0 .5rem
-  font-size .78rem
-  text-transform uppercase
-  letter-spacing .07em
+  margin 0 0 $s-2
+  font-size $t-1
+  line-height $lh-1
   color $muted
 
 .pairlabel code
-  font-size .78rem
+  font-size $t-1
   text-transform none
   letter-spacing 0
   color $ink
 
 .pair > pre
-  margin 0 0 1.5rem
+  margin 0
+
+@media (max-width: 760px)
+  .pair
+    grid-template-columns minmax(0, 1fr)
+    grid-template-rows none
+    grid-auto-flow row
+  .pair > pre
+    margin 0 0 $s-5
 
 .pair .pairlabel + .demo
   margin 0
@@ -109,31 +114,31 @@
   border 1px solid $accent
   radius $radius-sm
   background color-mix(in srgb, $accent-soft 45%, $panel)
-  padding 1.15rem 1.25rem 1rem
+  padding $s-4 $s-4 $s-4
 
 .demo input[data-wd-bind-input]
   width 100%
   box-sizing border-box
   font-family inherit
-  font-size .95rem
-  padding .55rem .7rem
+  font-size $t-1
+  padding $s-2 $s-3
   border 1px solid $line
   radius 8px
   bg $panel
   color $ink
-  margin 0 0 .75rem
+  margin 0 0 $s-3
 
 .demo .product
   display flex
   align-items center
   justify-content space-between
-  gap .75rem
-  padding .5rem .7rem
-  margin .35rem 0
+  gap $s-3
+  padding $s-2 $s-3
+  margin $s-1 0
   bg $panel
   border 1px solid $line
   radius 8px
-  font-size .95rem
+  font-size $t-1
 
 .demo .product p
   margin 0
@@ -143,8 +148,8 @@
   bg $accent
   color white
   font-family inherit
-  font-size .82rem
-  padding .4rem .8rem
+  font-size $t-1
+  padding $s-2 $s-3
   radius 999px
   cursor pointer
   flex-shrink 0
@@ -153,17 +158,17 @@
   bg $accent-deep
 
 .demo > p:last-of-type
-  margin .85rem 0 0
-  font-size .95rem
+  margin $s-3 0 0
+  font-size $t-1
 
 /* ── Live data strip (:fetch stars + visits) ────────────────────── */
 
 .livestrip
   display grid
   grid-template-columns repeat(4, 1fr)
-  gap 1rem
-  margin 1.5rem 0 2rem
-  padding 1.35rem 0
+  gap $s-4
+  margin $s-5 0 $s-6
+  padding $s-5 0
   border-top 1px solid $line-soft
   border-bottom 1px solid $line-soft
 
@@ -175,13 +180,13 @@
 .stat
   display flex
   flex-direction column
-  gap .2rem
+  gap $s-1
   min-width 0
 
 .stat > p
   margin 0
-  font-size 1.85rem
-  line-height 1.05
+  font-size $t-3
+  line-height $lh-3
   color $accent
   letter-spacing -.02em
   font-variant-numeric tabular-nums
@@ -190,17 +195,16 @@
    value sits on the same baseline whether it is static or fetched. */
 .stat > div[data-wd-if] p
   margin 0
-  font-size 1.85rem
-  line-height 1.05
+  font-size $t-3
+  line-height $lh-3
   color $accent
   letter-spacing -.02em
   font-variant-numeric tabular-nums
 
 .statlabel
-  font-size .88rem
-  line-height 1.35
+  font-size $t-1
+  line-height $lh-1
   color $ink-soft
-  max-width 20ch
 
 .statlabel p
   margin 0
@@ -208,16 +212,16 @@
 @media (max-width: 720px)
   .livestrip
     grid-template-columns 1fr 1fr
-    gap 1.25rem
+    gap $s-4
 
 /* ── Demo-directive widgets (`:try`) ────────────────────────────── */
 
 .try-card
   display inline-flex
   align-items center
-  gap .65rem
-  margin .35rem .5rem .35rem 0
-  padding .75rem 1rem
+  gap $s-3
+  margin $s-1 $s-2 $s-1 0
+  padding $s-3 $s-4
   border 1px solid $line
   radius 999px
   bg $panel
@@ -230,6 +234,6 @@
 .try-card span
   color white
   bg $accent
-  padding .1rem .5rem
+  padding $s-1 $s-2
   radius 999px
-  font-size .8rem
+  font-size $t-1

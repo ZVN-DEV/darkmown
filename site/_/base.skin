@@ -1,96 +1,135 @@
 /* ===================================================================
-   Darkmown design system — the refreshed brand foundation.
-   Warm, literary, premium. Serif for prose, system sans for chrome,
-   a refined mono for code. Ships zero JS; dark mode is OS-driven via
-   `tokens dark` (a pure CSS media query — no flash, no toggle script).
-   Every refreshed page and demo app includes this via /base.wd.
+   Darkmown design system: the shared foundation for every refreshed
+   page. Serif for prose, system sans for chrome, mono for code. Ships
+   zero JS; dark mode is OS-driven via `tokens dark`.
+   Spacing comes from one scale ($s-1 … $s-11) and type from five sizes
+   ($t-1 … $t-5, each with its own line height). Every refreshed page and
+   demo app includes this via /base.wd.
    =================================================================== */
 
 tokens
   ink #1c1814
-  ink-soft #4b4239
-  muted #756a5d
-  faint #9b9082
-  paper #faf8f3
-  paper-2 #f4f0e7
-  sunk #efe9dc
+  ink-soft #454545
+  muted #6b6b6b
+  faint #9a9a9a
+  paper #ffffff
+  paper-2 #f6f6f5
+  sunk #f0f0ef
   panel #ffffff
-  line #e7e1d4
-  line-soft #f0ebe0
+  line #e4e4e2
+  line-soft #efefee
   accent #0f6b5e
   accent-deep #0a4f45
-  accent-soft #e3f0ec
+  accent-soft #e6f0ee
   warm #b8462e
-  warm-soft #f8eae3
+  warm-soft #f7ebe7
   gold #b6822b
-  code-bg #1b2420
-  code-ink #e9efe7
-  code-line #2c3b34
-  code-fg #e9efe7
+  code-bg #1d201f
+  code-ink #e9ece9
+  code-line #2e3331
+  code-fg #e9ece9
   code-keyword #d9a8e0
   code-string #97d892
-  code-comment #859289
+  code-comment #8a918d
   code-function #88c4ee
   code-number #ecae78
-  code-punctuation #c1ccc6
+  code-punctuation #c3c9c6
   ring #0f6b5e
   radius 12px
   radius-sm 8px
   radius-lg 20px
   field-bg #ffffff
-  field-line #d9d2c4
-  field-line-strong #c4baa8
-  control-shadow 0 1px 2px rgba(28,24,20,.06)
-  control-shadow-hover 0 6px 18px -8px rgba(28,24,20,.45)
+  field-line #d6d6d4
+  field-line-strong #bdbdbb
+  control-shadow none
+  control-shadow-hover 0 8px 20px -12px rgba(0,0,0,.4)
   accent-press #094339
   on-accent #ffffff
+  s-1 4px
+  s-2 8px
+  s-3 12px
+  s-4 16px
+  s-5 24px
+  s-6 32px
+  s-7 40px
+  s-8 48px
+  s-9 64px
+  s-10 80px
+  s-11 96px
+  t-1 14px
+  lh-1 20px
+  t-2 18px
+  lh-2 28px
+  t-3 24px
+  lh-3 32px
+  t-4 36px
+  lh-4 40px
+  t-5 56px
+  lh-5 60px
+  frame 1320px
+  gutter 24px
+  section-gap 96px
+  sans system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif
+  serif ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, Cambria, serif
+  mono ui-monospace, "SF Mono", Menlo, Consolas, monospace
+  ease cubic-bezier(.2,.7,.3,1)
 
 tokens dark
-  ink #ece6db
-  ink-soft #c3bbab
-  muted #9a9081
-  faint #6f6657
-  paper #14110d
-  paper-2 #1a1612
-  sunk #221d17
-  panel #1e1913
-  line #2f281f
-  line-soft #261f18
+  ink #ececea
+  ink-soft #c4c4c2
+  muted #9a9a98
+  faint #6e6e6c
+  paper #121212
+  paper-2 #181818
+  sunk #212121
+  panel #1b1b1b
+  line #2e2e2e
+  line-soft #242424
   accent #5ccab4
   accent-deep #8fe0cf
   accent-soft #16302a
   warm #e88a6f
-  warm-soft #2c1f18
+  warm-soft #2c1f1a
   gold #d6a24e
-  code-bg #100d0a
-  code-ink #e4ebe2
-  code-line #2a231b
-  code-fg #e4ebe2
+  code-bg #0e0e0e
+  code-ink #e4e7e4
+  code-line #2a2a2a
+  code-fg #e4e7e4
   code-keyword #e2b9e8
   code-string #a6e0a1
-  code-comment #7c8983
+  code-comment #7f8582
   code-function #9bd0f4
   code-number #f2bb8a
-  code-punctuation #b6c2bc
+  code-punctuation #b9bfbc
   ring #5ccab4
-  field-bg #1a1612
-  field-line #38301f
-  field-line-strong #4a3f2c
-  control-shadow 0 1px 2px rgba(0,0,0,.4)
-  control-shadow-hover 0 8px 22px -10px rgba(0,0,0,.7)
+  field-bg #181818
+  field-line #3a3a3a
+  field-line-strong #4a4a4a
+  control-shadow none
+  control-shadow-hover 0 8px 22px -12px rgba(0,0,0,.7)
   accent-press #b6ecdc
   on-accent #0c1310
 
+/* Phones: tighter gutter and section rhythm, smaller display sizes. */
+@media (max-width: 760px)
+  :root
+    --gutter 16px
+    --section-gap 64px
+    --t-4 28px
+    --lh-4 32px
+    --t-5 36px
+    --lh-5 40px
+
 /* ── Reset & base ───────────────────────────────────────────────── */
 
-*
+*, *::before, *::after
   box-sizing border-box
 
 page
   margin 0
-  font-family ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, Cambria, serif
-  font-size 18px
-  line-height 1.65
+  font-family $serif
+  font-size $t-2
+  line-height $lh-2
   color $ink
   bg $paper
   -webkit-font-smoothing antialiased
@@ -103,79 +142,98 @@ page
 /* ── Typography ─────────────────────────────────────────────────── */
 
 h1, h2, h3, h4
-  line-height 1.1
   letter-spacing -.012em
   color $ink
   font-weight 600
+  text-wrap balance
 
 h1
-  font-size clamp(2.5rem, 6vw, 4.5rem)
+  font-size $t-5
+  line-height $lh-5
   letter-spacing -.025em
-  margin .2em 0 .35em
+  margin $s-2 0 $s-5
 
 h2
-  font-size clamp(1.6rem, 3vw, 2.25rem)
-  margin 2.4em 0 .6em
+  font-size $t-4
+  line-height $lh-4
+  letter-spacing -.02em
+  margin $s-9 0 $s-4
 
 h3
-  font-size 1.3rem
-  margin 1.8em 0 .4em
+  font-size $t-3
+  line-height $lh-3
+  margin $s-7 0 $s-2
+
+h4
+  font-size $t-2
+  line-height $lh-2
+  margin $s-5 0 $s-2
 
 p
-  margin 1em 0
-  max-width 68ch
+  margin $s-4 0
+
+ul, ol
+  margin $s-4 0
+  padding-left $s-5
+
+p, li, dd, blockquote
+  text-wrap pretty
 
 a
   color $accent
   text-underline-offset 2px
   text-decoration-thickness 1px
+  transition color .16s ease
 
 a:hover
   color $accent-deep
 
 strong
-  font-weight 650
+  font-weight 600
   color $ink
 
 hr
   border 0
   border-top 1px solid $line
-  margin 3rem 0
+  margin $s-8 0
 
 small, .small
-  font-size .82rem
+  font-size $t-1
+  line-height $lh-1
   color $muted
 
 /* Chrome (nav, buttons, labels, badges) leans on a clean sans for a
    modern editorial contrast against the serif prose. */
 .topnav, .btn, .eyebrow, .pill, .tag, .badge, .kbd, .sitefooter, .source-reveal summary
-  font-family system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif
+  font-family $sans
 
-/* ── Layout ─────────────────────────────────────────────────────── */
+/* ── Layout ─────────────────────────────────────────────────────────
+   One frame for every page: the nav, the content, and the footer all
+   share the same width and the same outer margins. ───────────────── */
 
 main
-  max-width 940px
+  max-width calc($frame + $gutter * 2)
   margin 0 auto
-  padding 0 1.5rem 5rem
+  padding 0 $gutter $s-11
 
 .wide
-  max-width 1140px
+  max-width calc($frame + $gutter * 2)
 
+/* Former eyebrow label: kept as a quiet lead-in in the text face, never
+   a tiny uppercase tracked tag. */
 .eyebrow
-  display inline-block
-  text-transform uppercase
-  letter-spacing .14em
-  font-size .74rem
-  font-weight 600
+  display block
+  font-size $t-1
+  line-height $lh-1
+  font-weight 500
   color $accent
-  margin 0 0 .35rem
+  margin 0 0 $s-2
 
 /* ── Buttons ────────────────────────────────────────────────────────
    Two ways to get a button, ONE consistent look:
    1. The `.btn` class (for link-styled buttons: <a class="btn">).
-   2. A bare <button> — what the `:button`/`:submit` directives emit with
-      no class. Both share the same sizing, states, and tokens so a demo,
-      a scaffold, or a docs page looks designed without per-page styling.
+   2. A bare <button>, which the `:button`/`:submit` directives emit with
+      no class. Both share the same sizing, states, and tokens.
    The bare-button default is the ACCENT (filled) treatment, because a
    directive button is almost always the page's primary action. Opt down
    to a quieter look with class="secondary" / class="ghost".
@@ -187,14 +245,13 @@ main
   display inline-flex
   align-items center
   justify-content center
-  gap .5rem
-  margin .4rem .5rem .4rem 0
-  padding .62rem 1.15rem
-  font-family system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif
-  font-size .94rem
-  font-weight 560
-  line-height 1.15
-  letter-spacing -.005em
+  gap $s-2
+  margin $s-1 $s-2 $s-1 0
+  padding $s-2 $s-4
+  font-family $sans
+  font-size $t-1
+  font-weight 500
+  line-height $lh-1
   color $ink
   bg $panel
   border 1px solid $line
@@ -203,10 +260,10 @@ main
   cursor pointer
   -webkit-appearance none
   appearance none
-  transition transform .14s cubic-bezier(.2,.7,.3,1), box-shadow .14s ease, background .14s ease, border-color .14s ease, color .14s ease
+  transition transform .18s $ease, box-shadow .18s ease, background .18s ease, border-color .18s ease, color .18s ease
 
-/* The filled accent default — applies to bare directive buttons and to
-   the opt-in `.btn.primary` / `.btn.warm` link variants. One-line list. */
+/* The filled accent default: bare directive buttons and the opt-in
+   `.btn.primary` / `.btn.warm` link variants. One-line list. */
 button, button[data-wd-action], button[data-wd-actions], [type=submit], .btn.primary
   bg $accent
   color $on-accent
@@ -226,12 +283,12 @@ button:active, button[data-wd-action]:active, button[data-wd-actions]:active, [t
   transform translateY(0)
   box-shadow $control-shadow
 
-/* Visible keyboard focus on every interactive control — accessibility. */
+/* Visible keyboard focus on every interactive control. */
 .btn:focus-visible, button:focus-visible, [type=submit]:focus-visible, [type=button]:focus-visible, [type=reset]:focus-visible
   outline 2px solid $ring
   outline-offset 2px
 
-/* Skip-to-content link (emitted by the page shell) — themed reveal on focus. */
+/* Skip-to-content link (emitted by the page shell): themed reveal on focus. */
 .wd-skip-link:focus
   bg $accent
   color $on-accent
@@ -245,7 +302,7 @@ button:disabled, [type=submit]:disabled, .btn[aria-disabled=true], [type=button]
   box-shadow none
   transform none
 
-/* Quieter, neutral button — a secondary/cancel action. One-line list. */
+/* Quieter, neutral button: a secondary/cancel action. One-line list. */
 .btn, button.secondary, button.ghost, .btn.secondary, .btn.ghost
   bg $panel
   color $ink
@@ -253,6 +310,7 @@ button:disabled, [type=submit]:disabled, .btn[aria-disabled=true], [type=button]
 
 .btn:hover
   transform translateY(-1px)
+  border-color $field-line-strong
   box-shadow $control-shadow-hover
 
 button.secondary:hover, .btn.secondary:hover
@@ -283,23 +341,23 @@ button.ghost:hover, .btn.ghost:hover
 
 /* ── Form controls ──────────────────────────────────────────────────
    `:input`/`:bind`/`:textarea`/`:select` emit bare <input>/<textarea>/
-   <select> — style them here so forms look designed by default. ─────── */
+   <select>: style them here so forms look designed by default. ─────── */
 
 input, textarea, select
-  font-family system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif
-  font-size .95rem
-  line-height 1.4
+  font-family $sans
+  font-size $t-1
+  line-height $lh-1
   color $ink
   bg $field-bg
   border 1px solid $field-line
   radius $radius-sm
-  padding .58rem .8rem
-  margin .35rem 0
+  padding $s-2 $s-3
+  margin $s-1 0
   width 100%
-  max-width 28rem
+  max-width 448px
   -webkit-appearance none
   appearance none
-  transition border-color .14s ease, box-shadow .14s ease, background .14s ease
+  transition border-color .18s ease, box-shadow .18s ease, background .18s ease
 
 input::placeholder, textarea::placeholder
   color $faint
@@ -318,36 +376,34 @@ input:disabled, textarea:disabled, select:disabled
   bg $sunk
 
 textarea
-  min-height 6.5rem
+  min-height 104px
   resize vertical
 
 /* Native select chevron (the appearance reset hides the default arrow). */
 select
-  background-image url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23756a5d' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")
+  background-image url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236b6b6b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")
   background-repeat no-repeat
-  background-position right .75rem center
-  padding-right 2.25rem
+  background-position right $s-3 center
+  padding-right $s-7
   cursor pointer
 
-/* Checkbox / radio — accent-tinted, comfortable hit target. The directive
-   emits <label><input type=checkbox|radio> Text</label> in .wd-checkboxes /
-   .wd-radios groups. One-line comma list. */
+/* Checkbox / radio: accent-tinted, comfortable hit target. One-line list. */
 .wd-checkboxes, .wd-radios
   display flex
   flex-direction column
-  gap .55rem
-  margin .5rem 0
+  gap $s-2
+  margin $s-2 0
 
 .wd-checkboxes label, .wd-radios label
   display flex
   align-items center
-  gap .55rem
+  gap $s-2
   cursor pointer
 
 [type=checkbox], [type=radio]
-  width 1.1rem
-  height 1.1rem
-  min-width 1.1rem
+  width 16px
+  height 16px
+  min-width 16px
   margin 0
   max-width none
   padding 0
@@ -359,28 +415,29 @@ select
   outline-offset 2px
 
 label
-  font-size .95rem
+  font-size $t-1
+  line-height $lh-1
   color $ink-soft
 
-/* The range slider (`:slider`) — tint the track to the brand accent. */
+/* The range slider (`:slider`): tint the track to the brand accent. */
 [type=range]
   accent-color $accent
   cursor pointer
   padding 0
 
 /* Framework control buttons (`:carousel` injects these at runtime). They
-   must NOT inherit the big accent pill above — reset them to a compact,
+   must NOT inherit the accent pill above: reset them to a compact,
    neutral round control. Page skins can still override. One-line lists. */
 .wd-carousel-prev, .wd-carousel-next
-  width 2.25rem
-  height 2.25rem
+  width 36px
+  height 36px
   padding 0
   margin 0
   bg $panel
   color $ink
   border 1px solid $line
   radius 999px
-  box-shadow $control-shadow
+  box-shadow none
 
 .wd-carousel-prev:hover, .wd-carousel-next:hover
   bg $panel
@@ -390,8 +447,8 @@ label
   box-shadow $control-shadow-hover
 
 .wd-carousel-dot
-  width .6rem
-  height .6rem
+  width 8px
+  height 8px
   padding 0
   margin 0
   border 0
@@ -413,37 +470,35 @@ label
   bg $panel
   border 1px solid $line
   radius $radius
-  padding 1.4rem
-  box-shadow 0 1px 2px rgba(28,24,20,.04)
+  padding $s-5
 
 .grid
   display grid
-  gap 1.1rem
+  gap $s-4
 
 .grid.cols-2
-  grid-template-columns repeat(2, 1fr)
+  grid-template-columns repeat(2, minmax(0, 1fr))
 
 .grid.cols-3
-  grid-template-columns repeat(3, 1fr)
+  grid-template-columns repeat(3, minmax(0, 1fr))
 
 .grid.auto
   grid-template-columns repeat(auto-fit, minmax(240px, 1fr))
 
 @media (max-width: 760px)
   .grid.cols-2, .grid.cols-3
-    grid-template-columns 1fr
+    grid-template-columns minmax(0, 1fr)
 
 /* ── Pills, tags, badges ────────────────────────────────────────── */
 
 .pill, .tag
   display inline-flex
   align-items center
-  gap .35rem
-  font-size .72rem
-  font-weight 600
-  text-transform uppercase
-  letter-spacing .06em
-  padding .28rem .6rem
+  gap $s-1
+  font-size $t-1
+  line-height $lh-1
+  font-weight 500
+  padding 0 $s-2
   radius 999px
 
 .pill
@@ -455,10 +510,11 @@ label
   color $muted
 
 .kbd
-  font-family ui-monospace, "SF Mono", Menlo, monospace
-  font-size .8rem
-  padding .15rem .4rem
-  radius 6px
+  font-family $mono
+  font-size $t-1
+  line-height $lh-1
+  padding 0 $s-1
+  radius 4px
   bg $panel
   border 1px solid $line
   color $ink-soft
@@ -466,45 +522,43 @@ label
 /* ── Callout ───────────────────────────────────────────────────── */
 
 .note, .callout
-  margin 1.6rem 0
-  padding 1rem 1.25rem
+  margin $s-5 0
+  padding $s-4 $s-5
   border 1px solid $line
-  border-left 3px solid $accent
+  border-left 4px solid $accent
   bg $panel
   radius $radius-sm
   color $ink-soft
-  font-size .96rem
 
 /* ── Code ───────────────────────────────────────────────────────── */
 
 code
-  font-family ui-monospace, "SF Mono", Menlo, Consolas, monospace
-  font-size .88em
+  font-family $mono
+  font-size $t-1
   bg $sunk
   color $accent-deep
-  padding .12rem .36rem
-  radius 6px
-  /* An inline token that wraps (`unsafe-eval` breaks at its hyphen) otherwise
-     leaves a half-open pill on each line: padding and rounding on the outer
-     edges only. `clone` gives every fragment the full box, so a wrapped token
-     reads as one styled run instead of a rendering artifact. Wrapping itself
-     is left alone on purpose: some inline tokens on this site run to 70+
-     characters, and `nowrap` would overflow the viewport on a phone. */
+  padding 0 $s-1
+  radius 4px
+  /* An inline token that wraps otherwise leaves a half-open pill on each
+     line. `clone` gives every fragment the full box, so a wrapped token
+     reads as one styled run. Wrapping itself is left alone on purpose:
+     `nowrap` would overflow the viewport on a phone. */
   box-decoration-break clone
   -webkit-box-decoration-break clone
+  overflow-wrap anywhere
 
 h1 code, h2 code, h3 code
-  font-size .82em
+  font-size 1em
 
 pre
   bg $code-bg
   color $code-ink
-  padding 1.2rem 1.35rem
-  margin 1.5rem 0
+  padding $s-4 $s-5
+  margin $s-5 0
   radius $radius
   overflow-x auto
-  line-height 1.62
-  font-size .87rem
+  font-size $t-1
+  line-height $lh-1
   box-shadow inset 0 0 0 1px $code-line
 
 pre code
@@ -518,35 +572,33 @@ pre code
 table
   border-collapse collapse
   width 100%
-  margin 1.5rem 0
-  font-size .95rem
+  margin $s-5 0
+  font-size $t-1
+  line-height $lh-1
 
 th
   text-align left
-  padding .6rem .9rem
+  padding $s-2 $s-3
   border-bottom 2px solid $line
   color $muted
+  font-family $sans
   font-weight 600
-  font-size .82rem
-  text-transform uppercase
-  letter-spacing .04em
 
 td
-  padding .6rem .9rem
+  padding $s-2 $s-3
   border-bottom 1px solid $line-soft
 
 blockquote
-  margin 1.6rem 0
-  padding .6rem 1.3rem
-  border-left 3px solid $accent
+  margin $s-5 0
+  padding $s-2 $s-5
+  border-left 4px solid $accent
   color $ink-soft
-  font-style italic
 
-/* ── "View source" reveal — the two-beat trick: a slick app, then the
+/* ── "View source" reveal: the two-beat trick, a slick app, then the
      Markdown it's made of. Wrap a fenced ```wd block in <details>. ── */
 
 .source-reveal
-  margin 1.5rem 0
+  margin $s-5 0
   border 1px solid $line
   radius $radius
   bg $panel
@@ -554,22 +606,22 @@ blockquote
 
 .source-reveal summary
   cursor pointer
-  padding .85rem 1.1rem
-  font-size .9rem
+  padding $s-3 $s-4
+  font-size $t-1
+  line-height $lh-1
   font-weight 600
   color $accent-deep
   list-style none
   display flex
   align-items center
-  gap .5rem
+  gap $s-2
 
 .source-reveal summary::-webkit-details-marker
   display none
 
 .source-reveal summary::before
   content "›"
-  font-size 1.1rem
-  transition transform .15s ease
+  transition transform .2s $ease
 
 .source-reveal[open] summary::before
   transform rotate(90deg)
@@ -580,10 +632,10 @@ blockquote
 
 /* ── Motion preference ──────────────────────────────────────────────
    Honour users who ask for less motion: drop the button lift/transition.
-   (@media must be indented in a .skin — its rules wrap automatically.) ── */
+   (@media must be indented in a .skin; its rules wrap automatically.) ── */
 
 @media (prefers-reduced-motion: reduce)
-  .btn, button, [type=submit], [type=button], input, textarea, select
+  .btn, button, [type=submit], [type=button], input, textarea, select, a
     transition none
   .btn:hover, button:hover, [type=submit]:hover
     transform none
@@ -592,24 +644,29 @@ blockquote
 
 .sitefooter
   border-top 1px solid $line
-  margin-top 4rem
-  padding 2.5rem 1.5rem
+  margin-top $s-9
+  padding $s-7 $gutter
   color $muted
-  font-size .9rem
+  font-size $t-1
+  line-height $lh-1
 
 .sitefooter .foot-inner
-  max-width 940px
+  max-width $frame
   margin 0 auto
   display flex
   flex-wrap wrap
-  gap 1rem 2rem
+  gap $s-4 $s-6
   align-items center
   justify-content space-between
+
+.sitefooter .foot-links
+  display flex
+  flex-wrap wrap
+  gap $s-2 $s-5
 
 .sitefooter a
   color $muted
   text-decoration none
-  margin-right 1.1rem
 
 .sitefooter a:hover
   color $accent

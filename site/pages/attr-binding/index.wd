@@ -10,7 +10,6 @@ description: A markdown link destination that reads :state or a loop row now bin
 <main>
 
 <section class="intro">
-  <span class="eyebrow">Darkmown 2.7</span>
 
 # Reactive links
 
@@ -54,7 +53,7 @@ A reactive `@loop` shares ONE row template, so a per-row destination has no sing
 - [{ p.name }](/products/{ p.slug }/)
 @endloop
 
-:button "Add a product" -> products append { "slug": "dune", "name": "Dune Rug" }
+:button "Add a Product" -> products append { "slug": "dune", "name": "Dune Rug" }
 
 </section>
 
@@ -66,7 +65,7 @@ The compiler vets URLs an author writes. A bound `href` carries a value that onl
 
 :state danger = "/safe/place/"
 
-:button "Set a safe URL" -> danger = "/safe/place/"
+:button "Set a Safe URL" -> danger = "/safe/place/"
 :button "Try a javascript: URL" -> danger = "javascript:alert(1)"
 
 The value in state: `{ danger }`
@@ -75,7 +74,7 @@ The value in state: `{ danger }`
 
 Click the second button and inspect the anchor: the whole attribute is emptied rather than half-applied, because the guard runs on the value the runtime assembled, not on the literal parts the author wrote.
 
-<a class="btn primary" href="/docs/#destinations-that-bind">Read the docs on destinations that bind</a>
+<a class="btn primary" href="/docs/#destinations-that-bind">Read the Docs on Destinations That Bind</a>
 
 </section>
 

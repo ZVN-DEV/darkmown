@@ -6,9 +6,9 @@
 .stats
   display grid
   grid-template-columns repeat(4, 1fr)
-  gap 1rem
-  margin 1.75rem 0 2.25rem
-  padding 1.5rem 0
+  gap $s-4
+  margin $s-5 0 $s-6
+  padding $s-5 0
   border-top 1px solid $line-soft
   border-bottom 1px solid $line-soft
 
@@ -17,20 +17,20 @@
 .stat
   display flex
   flex-direction column
-  gap .25rem
+  gap $s-1
   min-width 0
 
 .stat > p
   margin 0
-  font-size 2rem
-  line-height 1.05
+  font-size $t-4
+  line-height $lh-4
   color $accent
   letter-spacing -.02em
   font-variant-numeric tabular-nums
 
 .statlabel
-  font-size .85rem
-  line-height 1.4
+  font-size $t-1
+  line-height $lh-1
   color $ink-soft
 
 .statlabel p
@@ -40,12 +40,12 @@
    instead of crushing the columns. */
 .tablewrap
   overflow-x auto
-  margin 1.5rem 0
+  margin $s-5 0
 
 .tablewrap table
   margin 0
   min-width 720px
-  font-size .88rem
+  font-size $t-1
 
 .tablewrap th, .tablewrap td
   white-space nowrap
@@ -58,10 +58,10 @@
 .bench-cta
   display flex
   flex-wrap wrap
-  gap .6rem
-  margin 2.5rem 0 0
+  gap $s-2
+  margin $s-7 0 0
 
 @media (max-width: 760px)
   .stats
     grid-template-columns 1fr 1fr
-    gap 1.25rem
+    gap $s-4

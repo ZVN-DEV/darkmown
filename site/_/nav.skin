@@ -1,60 +1,100 @@
+/* The shared nav loads on EVERY page, including the older feature-demo
+   pages (/reactive, /loops, …) that don't include base.wd. So it carries
+   the light palette and the spacing and type scales too; keep these in
+   step with site/_/base.skin, which loads after it and wins on refreshed
+   pages. */
+
 tokens
-  ink #171717
-  paper #fbfaf7
+  ink #1c1814
+  paper #ffffff
   panel #ffffff
-  line #dedbd3
-  accent #16645a
-  warm #a83f2a
-  codebg #18221d
-  codeink #ecf3ea
+  line #e4e4e2
+  accent #0f6b5e
+  warm #b8462e
+  codebg #1d201f
+  codeink #e9ece9
   radius 8px
+  s-1 4px
+  s-2 8px
+  s-3 12px
+  s-4 16px
+  s-5 24px
+  s-6 32px
+  s-7 40px
+  s-8 48px
+  s-9 64px
+  s-10 80px
+  s-11 96px
+  t-1 14px
+  lh-1 20px
+  t-2 18px
+  lh-2 28px
+  t-3 24px
+  lh-3 32px
+  t-4 36px
+  lh-4 40px
+  t-5 56px
+  lh-5 60px
+  frame 1320px
+  gutter 24px
+  section-gap 96px
 
-/* No `tokens dark` here on purpose. The shared nav loads on EVERY page,
-   including the older feature-demo pages (/reactive, /loops, …) whose bespoke
-   component styles were never designed for a dark palette — flipping their
-   shared tokens made buttons unreadable. Dark mode is therefore opt-in: it
-   lives in base.skin, which only the refreshed pages and showcase apps include.
-   On those pages base.skin's dark tokens drive the nav too, so it still goes
-   dark there. */
+@media (max-width: 760px)
+  :root
+    --gutter 16px
+    --section-gap 64px
+    --t-4 28px
+    --lh-4 32px
+    --t-5 36px
+    --lh-5 40px
 
+*, *::before, *::after
+  box-sizing border-box
+
+/* No `tokens dark` here on purpose: the older feature-demo pages were never
+   designed for a dark palette. Dark mode is opt-in through base.skin, which
+   only the refreshed pages and showcase apps include; on those pages its
+   dark tokens drive the nav too. */
+
+/* A plain bar. Its contents line up with the page frame: the side padding
+   is the gutter, or more on wide screens so the brand sits on the same
+   left edge as the content below. */
 .topnav
   display flex
   flex-wrap wrap
-  gap .35rem 1.1rem
+  gap $s-1 $s-5
   align-items center
-  padding .85rem 1.5rem
+  padding $s-4 max($gutter, calc((100% - $frame) / 2))
   max-width 100%
   box-sizing border-box
   border-bottom 1px solid $line
-  background color-mix(in srgb, $paper 82%, transparent)
-  backdrop-filter saturate(1.4) blur(10px)
+  bg $paper
   position sticky
   top 0
   z-index 20
-  font-size .92rem
-
-@media (max-width: 600px)
-  .topnav
-    padding .75rem 1rem
-    gap .3rem .8rem
+  font-family system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif
+  font-size $t-1
+  line-height $lh-1
 
 .topnav .brand
   font-weight 700
-  font-size 1.08rem
+  font-size $t-2
+  line-height $lh-2
   letter-spacing -.02em
   color $warm
   text-decoration none
-  margin-right .5rem
+  margin-right $s-2
 
 .topnav .nav-links
   display inline-flex
   flex-wrap wrap
-  gap .35rem 1.1rem
+  gap $s-1 $s-5
   align-items center
 
 .topnav a
   color $accent
   text-decoration none
+  transition color .16s ease
 
 .topnav a:hover
   color $ink
@@ -64,25 +104,87 @@ tokens
   color $ink
   font-weight 600
 
-code
-  background color-mix(in srgb, $paper 50%, $panel)
+/* Phones: brand and GitHub share the first row, the links take the
+   second, so the bar is two even rows instead of three ragged ones. */
+@media (max-width: 600px)
+  .topnav
+    padding $s-3 $gutter
+    gap $s-2 $s-3
+  .topnav .nav-links
+    order 3
+    flex-basis 100%
+    justify-content space-between
+    gap $s-1 $s-2
+
+/* Heading sizes for the older pages that don't load base.skin (base.skin
+   loads after this file and sets the same steps on refreshed pages). */
+h2
+  font-size $t-4
+  line-height $lh-4
+
+h3
+  font-size $t-3
+  line-height $lh-3
+
+h1, h2, h3
+  text-wrap balance
+
+p, li
+  text-wrap pretty
+
+/* Flow spacing and controls for the older pages that don't load
+   base.skin (base.skin sets the same values on refreshed pages). */
+p
+  margin $s-4 0
+
+ul, ol
+  margin $s-4 0
+  padding-left $s-5
+
+h1
+  margin $s-2 0 $s-5
+
+h2
+  margin $s-9 0 $s-4
+
+h3
+  margin $s-7 0 $s-2
+
+input, textarea, select
+  font inherit
+  font-size $t-1
+  line-height $lh-1
+  padding $s-2 $s-3
   border 1px solid $line
-  padding .1rem .32rem
-  radius 5px
-  font-size .9em
+  radius 8px
+
+[type=checkbox], [type=radio]
+  margin 0 $s-2 0 0
+
+/* The page shell's skip link, on the same type and spacing steps. */
+.wd-skip-link
+  padding $s-2 $s-4
+  font 600 14px/20px system-ui, sans-serif
+
+code
+  background color-mix(in srgb, $line 45%, $panel)
+  border 1px solid $line
+  padding 0 $s-1
+  radius 4px
+  font-size $t-1
 
 h1 code, h2 code, h3 code
-  font-size .85em
+  font-size 1em
 
 pre
   bg $codebg
   color $codeink
-  padding 1.1rem 1.3rem
-  margin 1.2rem 0
+  padding $s-4 $s-5
+  margin $s-5 0
   radius $radius
   overflow-x auto
-  line-height 1.6
-  font-size .9rem
+  font-size $t-1
+  line-height $lh-1
   box-shadow inset 0 0 0 1px rgba(255,255,255,.08)
 
 pre code
@@ -95,21 +197,21 @@ pre code
 table
   border-collapse collapse
   bg $panel
-  margin 1rem 0
+  margin $s-4 0
 
 th
   text-align left
   border 1px solid $line
-  padding .5rem .9rem
-  background color-mix(in srgb, $paper 60%, $line)
+  padding $s-2 $s-3
+  background color-mix(in srgb, $line 50%, $panel)
 
 td
   border 1px solid $line
-  padding .5rem .9rem
+  padding $s-2 $s-3
 
 blockquote
-  margin 1.2rem 0
-  padding .6rem 1.2rem
-  border-left 3px solid $accent
+  margin $s-5 0
+  padding $s-2 $s-5
+  border-left 4px solid $accent
   bg $panel
   radius $radius

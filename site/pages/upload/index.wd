@@ -10,7 +10,6 @@ description: A :form containing a file field submits as multipart FormData inste
 <main>
 
 <section class="intro">
-  <span class="eyebrow">Darkmown 2.7</span>
 
 # File upload
 
@@ -54,7 +53,7 @@ Submit with no file to see the failure path: the endpoint answers `422` with a J
 - Bound controls inside the form (a `:bind`, a bound `:select`) carry no `name`, so `FormData` never sees them. On the multipart path they are appended by their state key rather than silently dropped.
 - A file field with `method="get"` is a compile error. A GET request has no body, so only the file's name would ever travel, the kind of failure that looks like it worked.
 
-<a class="btn primary" href="/docs/#file-upload">Read the docs on file upload</a>
+<a class="btn primary" href="/docs/#file-upload">Read the Docs on File Upload</a>
 
 </section>
 

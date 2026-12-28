@@ -10,7 +10,6 @@ description: A filter that survives a reload and travels in a shared link. from-
 <main>
 
 <section class="intro">
-  <span class="eyebrow">Darkmown 2.7</span>
 
 # The URL is state
 
@@ -61,7 +60,7 @@ Type in the box and watch the address bar. Then reload the page: the search and 
 - Combine it with `persist` and the precedence is URL first, then the stored value, then the seed, so a link you were sent wins over what this browser remembers.
 - `from-url` belongs to `:state` only. A `:store` is shared by every page and every tab, while a query parameter belongs to one page's address, so putting `from-url` on a `:store` is a compile error rather than a guess.
 
-<a class="btn primary" href="/docs/#url-as-state-from-url">Read the docs on URL as state</a>
+<a class="btn primary" href="/docs/#url-as-state-from-url">Read the Docs on URL as State</a>
 
 </section>
 

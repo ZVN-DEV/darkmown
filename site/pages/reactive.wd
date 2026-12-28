@@ -30,8 +30,8 @@ Counter is warming up.
 
 :state open = false
 
-:button "Show details" -> open = true
-:button "Hide details" -> open = false
+:button "Show Details" -> open = true
+:button "Hide Details" -> open = false
 
 :if open
 The details are visible now.
@@ -49,14 +49,15 @@ The same `@loop` that unrolls static data also drives reactive lists. Items are 
 - **{ todo.title }** — { todo.owner }
 @endloop
 
-:button "Add todo" -> todos += {"id": 3, "title": "Live compile", "owner": "Testing"}
+:button "Add Todo" -> todos += {"id": 3, "title": "Live compile", "owner": "Testing"}
 
 ## Multi-branch conditionals + reactive classes
 
 `:if … :else if … :else … :endif` picks one of several branches per row, and a container class can react to the row too: `.class when <predicate>` toggles a class from the same whitelist `@loop … where` uses. Each card below picks one of three badges *and* tags itself `.is-done` / `.is-blocked`, all reactive:
 
 <style>
-.task-row { border-left: 4px solid #9991; padding-left: .6rem; }
+.task-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 8px 0; border-left: 4px solid #9991; padding-left: 12px; }
+.task-row p { margin: 0; }
 .task-row.is-done { border-left-color: #2e9e5b; }
 .task-row.is-blocked { border-left-color: #d2453f; }
 </style>
@@ -76,7 +77,7 @@ in progress …
 :::
 @endloop
 
-:button "Add a finished task" -> tasks += {"id": 4, "title": "Ship it", "done": true, "blocked": false}
+:button "Add a Finished Task" -> tasks += {"id": 4, "title": "Ship it", "done": true, "blocked": false}
 
 Each row picks one of three states from a single `:else if` chain, and its left border color comes from a reactive `.class when …` — plain Markdown, no component, no ternary, no JavaScript.
 
@@ -93,7 +94,7 @@ Each row picks one of three states from a single `:else if` chain, and its left 
 @loop products into p where p.name contains q
 ::: card .product
 **{ p.name }** — ${ p.price }
-:button "Add to cart" -> cart += p
+:button "Add to Cart" -> cart += p
 :::
 @endloop
 
@@ -130,7 +131,7 @@ Two sections can each own a state value named `tally` without colliding. Buttons
 
 The left tally is { tally }.
 
-:button "Bump left" -> tally++
+:button "Bump Left" -> tally++
 :::
 
 ::: section #right .tally-card
@@ -140,7 +141,7 @@ The left tally is { tally }.
 
 The right tally is { tally }.
 
-:button "Bump right" -> tally++
+:button "Bump Right" -> tally++
 :::
 
 Static pages like the docs stay runtime-free.

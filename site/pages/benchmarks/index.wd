@@ -12,10 +12,6 @@ schema: TechArticle
 
 ::: main
 
-::: eyebrow
-Benchmarks
-:::
-
 # Same site. Same copy. A tenth of the JavaScript.
 
 We took a live production marketing site, a multi-location dental practice running **Next.js 16, React 19, and Tailwind on Vercel**, and rebuilt it in Darkmown: same copy, same images, same fonts, same CMS content pipeline. Then we measured both. This page is every number we found, including the two categories where the rebuild is worse.
@@ -116,8 +112,8 @@ Both of these were real losses on measured bytes, not hypotheticals, and both sh
 - Whether a production dental site keeps Google Tag Manager is a business decision, not a framework property. The rebuild demonstrates the site works without it, and the ~357 KB saving is stated as such.
 
 ::: bench-cta
-[Read the docs](/docs/){.btn .primary}
-[Try Darkmown in your browser](/playground/){.btn}
+[Read the Docs](/docs/){.btn .primary}
+[Try Darkmown in Your Browser](/playground/){.btn}
 [Darkmown vs. Markdoc](/vs/markdoc/){.btn}
 :::
 

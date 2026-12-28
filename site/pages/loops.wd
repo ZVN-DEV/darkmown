@@ -42,8 +42,8 @@ the loop meta vars: `{ $number }` is the 1-based index, and `:if $first` /
 The list above is sorted oldest-first. `offset` is wired to a `:state`, so a
 button can slide the window without a reload:
 
-:button "Sort: skip the eldest" -> sortOffset = 1
-:button "Reset order" -> sortOffset = 0
+:button "Sort: Skip the Eldest" -> sortOffset = 1
+:button "Reset Order" -> sortOffset = 0
 
 ## Reactive paging with `limit`
 
@@ -58,7 +58,7 @@ reload.
 :::
 @endloop
 
-:button "Show more" -> pageSize += 2
+:button "Show More" -> pageSize += 2
 :button "Collapse" -> pageSize = 2
 :::
 

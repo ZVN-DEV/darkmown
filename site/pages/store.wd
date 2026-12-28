@@ -25,8 +25,8 @@ tab. Add a couple of items, refresh the page, and the count holds.
 
 Cart: { cart.length }
 
-:button "Add to cart" -> cart append {"id": "sticker", "name": "Sticker", "price": 4}
-:button "Reset cart" -> cart reset
+:button "Add to Cart" -> cart append {"id": "sticker", "name": "Sticker", "price": 4}
+:button "Reset Cart" -> cart reset
 
 @loop cart into line
 ::: card .line
@@ -65,8 +65,8 @@ behave identically, and each one states its intent on the line itself.
 
 Persisted `:state`: **{ kept }**, persisted `:store`: **{ also }**
 
-:button "Count the state" -> kept++
-:button "Count the store" -> also++
+:button "Count the State" -> kept++
+:button "Count the Store" -> also++
 
 Bump both, reload, and the pair comes back. Writing the token that already
 matches the default is redundant but never wrong, which is the point: a
